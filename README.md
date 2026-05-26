@@ -1,4 +1,4 @@
-# Monitor Ambiental com ESP32-WROOM, DHT22, HW-069 e LED interno
+# Monitor com ESP32-WROOM, DHT22, HW-069 e LED interno
 
 ## Componentes atualmente utilizados
 
